@@ -1,0 +1,297 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3f1fa;
+  color: #29263d;
+}
+
+.page-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+}
+
+.todo-app {
+  width: 100%;
+  max-width: 550px;
+  background-color: white;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 30px rgba(50, 40, 90, 0.08);
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.brand-mark {
+  width: 45px;
+  height: 45px;
+  background-color: #eee9ff;
+  color: #7655d9;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  margin: 0 auto 18px;
+  overflow: hidden;
+}
+
+.brand-mark img{
+  height: 100%;
+}
+
+.eyebrow {
+  color: #8569d5;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.app-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #29263d;
+}
+
+.subtitle {
+  color: #89869b;
+  font-size: 14px;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #e5e1ef;
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
+}
+
+.task-form input:focus {
+  border-color: #8569d5;
+}
+
+.task-form input::placeholder {
+  color: #aaa6b8;
+}
+
+.add-button {
+  padding: 12px 18px;
+  background-color: #7957d5;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #6341bd;
+}
+
+.add-button:disabled {
+  background-color: #bcb0db;
+  cursor: not-allowed;
+}
+
+/* Filter Section */
+
+.list-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  gap: 10px;
+}
+
+.filter-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.filter-button {
+  padding: 8px 13px;
+  border: none;
+  background-color: transparent;
+  color: #858196;
+  border-radius: 7px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.filter-button:hover {
+  background-color: #f3f0fa;
+}
+
+.filter-button.selected {
+  background-color: #eee9ff;
+  color: #7655d9;
+  font-weight: bold;
+}
+
+.task-count {
+  color: #9995a8;
+  font-size: 12px;
+}
+
+.task-list {
+  border-top: 1px solid #f0edf5;
+}
+
+.task-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 16px 5px;
+  border-bottom: 1px solid #f0edf5;
+}
+
+.check-button {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+  border: 2px solid #d6d0e5;
+  background-color: white;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.is-complete .check-button {
+  background-color: #7957d5;
+  border-color: #7957d5;
+}
+
+.task-title {
+  flex: 1;
+  font-size: 14px;
+  color: #39364c;
+  overflow-wrap: anywhere;
+}
+
+.is-complete .task-title {
+  color: #aaa6b5;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  border: none;
+  background: none;
+  color: #aaa5b5;
+  font-size: 23px;
+  cursor: pointer;
+  padding: 0 5px;
+}
+
+.delete-button:hover {
+  color: #e45c6b;
+}
+
+/* Empty State */
+
+.empty-state {
+  text-align: center;
+  padding: 45px 15px;
+}
+
+.empty-icon {
+  font-size: 35px;
+  color: #9b83e3;
+  margin-bottom: 15px;
+}
+
+.empty-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #39364c;
+}
+
+.empty-copy {
+  font-size: 13px;
+  color: #9995a8;
+  line-height: 1.6;
+}
+
+/* Footer */
+
+.app-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 22px;
+  color: #aaa6b5;
+  font-size: 12px;
+}
+
+.clear-button {
+  border: none;
+  background: none;
+  color: #7957d5;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.clear-button:hover {
+  color: #6341bd;
+}
+
+.page-note {
+  margin-top: 22px;
+  color: #aaa5b8;
+  font-size: 13px;
+}
+
+.page-note span {
+  color: #8569d5;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 480px) {
+  .todo-app {
+    padding: 22px 18px;
+  }
+
+  .app-header h1 {
+    font-size: 27px;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .add-button {
+    padding: 13px;
+  }
+
+  .filter-button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .task-count {
+    font-size: 11px;
+  }
+}
